@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Detail Form</title>
+    <link rel="stylesheet" href="css/custom-style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="row">
+                <div class="col-3">
+                    <a class="header_logo" href="javascript:void(0);">
+                        <img class="img-fluid" src="images/logo.webp" alt="logo">
+                    </a>
+                </div>
+                <div class="col-9">
+                    <div class="nav_wrapper">
+                        <ul class="menu">
+                            <li class="fs-24"><a href="javascript:void(0);">About RTI</a></li>
+                            <li class="fs-24 has-dropdown"><a href="javascript:void(0);">Services</a>
+                                <div class="mega_menu_wrapper">
+                                        <div class="container">
+                                            <ul class="mega_menu">
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Personal RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Complaint Tracking</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Marksheet Verification</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Answer Copy</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Passport Delay</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Income Tax Refund</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">FIR Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">EPF Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Pension Inquiry Tracking</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">IRCTC Payment & Refund Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Property Related RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Encumbrance Certificate</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Khasra / Pahani Records</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Mutation Related Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Link Documents</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Sale Deed Copies</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Land Survey Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Registration Refund Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Dharani (Telangana-specific land-related issues)</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Meebhoomi (Andhra Pradesh-specific land-related issues)</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Social RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">MP/MLA Fund Utilization</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Gram Panchayat Inquiry</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Fund Utilization</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Road Work Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Street Lights</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Toll Collection</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Municipality-Related</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Public Transportation</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Other RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Citizen Charter of  Government Offices</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Refunds from Government Offices/Departments</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Certified Copies from Government Offices/Departments</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">RTA-Related Queries</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">First RTI Appeal</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Second RTI Appeal</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                </div>
+                            </li>
+                            <li class="fs-24"><a href="javascript:void(0);">My RTI</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Pricing</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Blogs</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Team</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Contact Us</a></li>
+                            <li class="mobile_menu">
+                                <ul class="nav_menu">
+                                    <li class="fs-28"><a href="javascript:void(0);">Log in / Sign Up</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">File My RTI Now</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">My RTI</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">FAQs</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">Contact Us</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);"><span class="call"><img class="img-fluid" src="images/call-support.png" alt=""></span>Support Team</a></li>
+                                </ul>
+                                <ul class="nav_details">
+                                    <li class="fs-18">Email: <a href="mailto:support@FileMyRTI.com">support@FileMyRTI.com</a></li>
+                                    <li class="fs-18">Phone: <a href="tel:+91 1234567890">+91 1234567890</a></li>
+                                    <li class="fs-18">Mon - Sun : 9:00 AM to 7:00 PM</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a href="javascript:void(0);" class="nav_btn">
+                            <div class="toggler"></div>
+                        </a>
+                        <a href="javascript:void(0);" class="nav_btn_m">
+                            <div class="toggler"></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <header class="breadcrumb_banner bg_none">
+            <img class="img-fluid bg_img" src="images/about-us/about-banner.webp" alt="about us banner">
+                <div class="container">
+                    <div class="row banner_row">
+                        <div class="col-12 col-sm-12">
+                            <div class="breadcrumb">
+                               <ol>
+                                <li class="fs-24"><a href="javascript:void(0);">Home</a></li>
+                                <li class="fs-24"><a href="javascript:void(0);">Marksheet Verification</a></li>
+                                <li class="fs-24"><a href="javascript:void(0);">Personal RTI</a></li>
+                                <li class="fs-24 active">Marksheet Verification</li>
+                               </ol>
+                            </div>
+                            <div class="breadcrumb_heading">
+                                <h1 class="title fs-72">Service Detail</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </header>
+
+        <section class="serviceform_section">
+            <div class="container">
+                <div class="row service-form-row">
+                    <div class="col-12 col-sm-9">
+                        <div class="service_form">
+                            <form action="">
+                                <div class="form_tab_wrapper">
+                                    <div class="form_tabs">
+                                        <ul class="form_tab_list">
+                                            <li><a class="form_tab_item active fs-28" href="javascript:void(0);" data-toggle="tab" data-id="form_tab1"><span class="step">step 1</span><span class="title">Personal Details</span><span class="step_check"><img class="img-fluid" src="images/service-detail/step-check.svg" alt="check-icon"></span></a></li>
+                                            <li><a class="form_tab_item fs-28" href="javascript:void(0);" data-toggle="tab" data-id="form_tab2"><span class="step">step 2</span><span class="title">Marksheet Details</span><span class="step_check"><img class="img-fluid" src="images/service-detail/step-check.svg" alt="check-icon"></span></a></li>
+                                            <li><a class="form_tab_item fs-28" href="javascript:void(0);" data-toggle="tab" data-id="form_tab3"><span class="step">step 3</span><span class="title">Payment Details</span><span class="step_check"><img class="img-fluid" src="images/service-detail/step-check.svg" alt="check-icon"></span></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="form_row form_step_1">
+                                    <div class="form_data">
+                                        <div class="form_item">
+                                            <label for="first_name">First Name</label>
+                                            <input class="form_field" type="text" name="first_name" id="" placeholder="" required>
+                                        </div>
+                                    
+                                    
+                                        <div class="form_item">
+                                            <label for="last_name">Last Name</label>
+                                            <input class="form_field" type="text" name="last_name" id="" placeholder="" required>
+                                        </div>
+                                    
+                                    
+                                        <div class="form_item">
+                                            <label for="email">Email Address</label>
+                                            <input class="form_field" type="email" name="email" id="" placeholder="" required>
+                                        </div>
+                                    
+                                    
+                                        <div class="form_item">
+                                            <label for="phone_number">Phone Number</label>
+                                            <input class="form_field" type="tel" pattern="\d{3}[\s-]?\d{3}[\s-]?\d{4}" name="phone_number" id="" placeholder="" required>
+                                        </div>
+                                    
+                                    
+                                        <div class="form_item">
+                                            <label for="address">Full Address</label>
+                                            <input class="form_field" type="text" name="address" id="" placeholder="" required>
+                                        </div>
+                                    
+                                    
+                                        <div class="form_item">
+                                            <label for="postal_code">Postal Code</label>
+                                            <input class="form_field" type="text" pattern="^\d{6}$" name="postal_code" id="" placeholder="" required>
+                                        </div>
+                                    </div>
+                                    <div class="form_action_wrap">
+                                        <div class="form_action">
+                                            <button type="submit" class="theme-btn"><span>Next</span></button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form_row form_step_2">
+                                    <div class="form_data">
+                                        <div class="form_item">
+                                            <label for="course_name">Course Name</label>
+                                            <input class="form_field" type="text" name="course_name" id="" placeholder="" required>
+                                        </div>
+                                    
+                                    
+                                        <div class="form_item">
+                                            <label for="college_name">College/University</label>
+                                            <input class="form_field" type="text" name="college_name" id="" placeholder="" required>
+                                        </div>
+                                    
+                                    
+                                        <div class="form_item">
+                                            <label for="roll_number">Registration/Roll Number</label>
+                                            <input class="form_field" type="text" name="roll_number" id="" placeholder="" required>
+                                        </div>
+                                    
+                                    
+                                        <div class="form_item">
+                                            <label for="study_year">Year of Study</label>
+                                            <input class="form_field" type="text" name="study_year" id="" placeholder="" required>
+                                        </div>
+                                    
+                                    
+                                        <div class="form_item add_info">
+                                            <label for="additional_info">Additional Information (Optional)</label>
+                                            <input class="form_field" type="text" name="additional_info" id="" placeholder="">
+                                        </div>
+                                    </div>
+                                    <div class="form_action_wrap">
+                                        <div class="form_action">
+                                            <button type="submit" class="theme-btn"><span>Previous</span></button>
+                                            <button type="submit" class="theme-btn"><span>Next</span></button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <br>
+                                <div class="form_row form_step_3">
+                                    <div class="form_data">
+                                        <div class="form_table">
+                                            <div class="form_info">
+                                                <div class="form_number">RTI Application No: 1234567</div>
+                                                <div class="upload_file d-none">
+                                                    <button class="upload-file-btn">Upload File <span class="plus_upload"><img class="img-fluid" src="images/service-detail/plus-upload.svg" alt="plus upload icon"></span></button>
+                                                    <input type="file" name="myfile" />
+                                                </div>
+                                                <div class="upload_file preview-btn" id="preview-section">
+                                                    <a class="upload-file-btn" target="blank" href="https://filemyrit.devsproject.com/backend/public/preview-document/eyJpdiI6IlM0cnBoeHZQeUZFdkJmNkpjTFNpY0E9PSIsInZhbHVlIjoiZ0p6Y3M3YWE3ZnNydllpK2ZoT3p4K0lSV2VLUXZqdDNsZGVyRmE5Qk8yWHJueTA5WUFRbUd0UjJMdU9NVW16YyIsIm1hYyI6ImJhNzlhMTgxMmVlZTBjY2E5ODAwYTMzMTQ5MmVmY2RlODgwMjVlNDVmNmRiYWU4NzE2Njg2OGIwOGM1NzBhODYiLCJ0YWciOiIifQ==">Preview </a>
+                                                    <span class="remove-file">X</span>
+                                                    
+                                                </div>
+                                                <div class="upload_file upload_docs">
+                                                    <a class="theme-btn-link" href="#">upload docs</a>
+                                                </div>
+                                                <div class="upload_doc_modal active">
+                                                    <div class="upload_doc_modal_wrap">
+                                                        <div class="modal_header">
+                                                            <h4 class="heading">Attachments</h4>
+                                                            <button class="close">
+                                                                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.29289 5.29289C5.68342 4.90237 6.31658 4.90237 6.70711 5.29289L12 10.5858L17.2929 5.29289C17.6834 4.90237 18.3166 4.90237 18.7071 5.29289C19.0976 5.68342 19.0976 6.31658 18.7071 6.70711L13.4142 12L18.7071 17.2929C19.0976 17.6834 19.0976 18.3166 18.7071 18.7071C18.3166 19.0976 17.6834 19.0976 17.2929 18.7071L12 13.4142L6.70711 18.7071C6.31658 19.0976 5.68342 19.0976 5.29289 18.7071C4.90237 18.3166 4.90237 17.6834 5.29289 17.2929L10.5858 12L5.29289 6.70711C4.90237 6.31658 4.90237 5.68342 5.29289 5.29289Z" fill="#0F1729"/>
+                                                                    </svg>
+                                                            </button>
+                                                        </div>
+                                                        <div class="modal_body">
+                                                            <div class="modal_area">
+                                                                <div class="modal_left">
+                                                                    <ul>
+                                                                        <li>
+                                                                            <a href="javascript:void(0);">
+                                                                                <span class="list_icon">
+                                                                                    <svg fill="#000000" width="24px" height="24px" viewBox="0 -8 72 72" id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg"><title>file-text-o</title><path d="M47.76,36.76H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,0,0,0-2.16Z"/><path d="M47.76,22.6H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/><path d="M46.92,0H18.74A3.44,3.44,0,0,0,15.3,3.43V52.57A3.44,3.44,0,0,0,18.74,56H53.26a3.44,3.44,0,0,0,3.44-3.43V10.62Zm.81,5.14L52,9.79H47.73Zm6.08,47.43a.55.55,0,0,1-.55.55H18.74a.55.55,0,0,1-.55-.55V3.43a.54.54,0,0,1,.55-.54H44.85v8.35a1.45,1.45,0,0,0,1.44,1.44h7.52Z"/><path d="M47.76,29.62H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/></svg>
+                                                                                </span>Document Name
+                                                                            </a>
+                                                                        </li>
+                                                                        <li>
+                                                                            <a href="javascript:void(0);">
+                                                                                <span class="list_icon">
+                                                                                    <svg fill="#000000" width="24px" height="24px" viewBox="0 -8 72 72" id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg"><title>file-text-o</title><path d="M47.76,36.76H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,0,0,0-2.16Z"/><path d="M47.76,22.6H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/><path d="M46.92,0H18.74A3.44,3.44,0,0,0,15.3,3.43V52.57A3.44,3.44,0,0,0,18.74,56H53.26a3.44,3.44,0,0,0,3.44-3.43V10.62Zm.81,5.14L52,9.79H47.73Zm6.08,47.43a.55.55,0,0,1-.55.55H18.74a.55.55,0,0,1-.55-.55V3.43a.54.54,0,0,1,.55-.54H44.85v8.35a1.45,1.45,0,0,0,1.44,1.44h7.52Z"/><path d="M47.76,29.62H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/></svg>
+                                                                                </span>Document Name
+                                                                            </a>
+                                                                        </li>
+                                                                        <li>
+                                                                            <a href="javascript:void(0);">
+                                                                                <span class="list_icon">
+                                                                                    <svg fill="#000000" width="24px" height="24px" viewBox="0 -8 72 72" id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg"><title>file-text-o</title><path d="M47.76,36.76H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,0,0,0-2.16Z"/><path d="M47.76,22.6H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/><path d="M46.92,0H18.74A3.44,3.44,0,0,0,15.3,3.43V52.57A3.44,3.44,0,0,0,18.74,56H53.26a3.44,3.44,0,0,0,3.44-3.43V10.62Zm.81,5.14L52,9.79H47.73Zm6.08,47.43a.55.55,0,0,1-.55.55H18.74a.55.55,0,0,1-.55-.55V3.43a.54.54,0,0,1,.55-.54H44.85v8.35a1.45,1.45,0,0,0,1.44,1.44h7.52Z"/><path d="M47.76,29.62H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/></svg>
+                                                                                </span>Document Name
+                                                                            </a>
+                                                                        </li>
+                                                                    </ul>
+                                                                </div>
+                                                                <div class="modal_right">
+                                                                    <ul>
+                                                                        <li>
+                                                                            <a href="javascript:void(0);">
+                                                                                <span class="list_icon">
+                                                                                    <svg fill="#000000" width="24px" height="24px" viewBox="0 -8 72 72" id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg"><title>file-text-o</title><path d="M47.76,36.76H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,0,0,0-2.16Z"/><path d="M47.76,22.6H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/><path d="M46.92,0H18.74A3.44,3.44,0,0,0,15.3,3.43V52.57A3.44,3.44,0,0,0,18.74,56H53.26a3.44,3.44,0,0,0,3.44-3.43V10.62Zm.81,5.14L52,9.79H47.73Zm6.08,47.43a.55.55,0,0,1-.55.55H18.74a.55.55,0,0,1-.55-.55V3.43a.54.54,0,0,1,.55-.54H44.85v8.35a1.45,1.45,0,0,0,1.44,1.44h7.52Z"/><path d="M47.76,29.62H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/></svg>
+                                                                                </span>Document Name
+                                                                            </a>
+                                                                        </li>
+                                                                        <li>
+                                                                            <a href="javascript:void(0);">
+                                                                                <span class="list_icon">
+                                                                                    <svg fill="#000000" width="24px" height="24px" viewBox="0 -8 72 72" id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg"><title>file-text-o</title><path d="M47.76,36.76H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,0,0,0-2.16Z"/><path d="M47.76,22.6H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/><path d="M46.92,0H18.74A3.44,3.44,0,0,0,15.3,3.43V52.57A3.44,3.44,0,0,0,18.74,56H53.26a3.44,3.44,0,0,0,3.44-3.43V10.62Zm.81,5.14L52,9.79H47.73Zm6.08,47.43a.55.55,0,0,1-.55.55H18.74a.55.55,0,0,1-.55-.55V3.43a.54.54,0,0,1,.55-.54H44.85v8.35a1.45,1.45,0,0,0,1.44,1.44h7.52Z"/><path d="M47.76,29.62H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/></svg>
+                                                                                </span>Document Name
+                                                                            </a>
+                                                                        </li>
+                                                                        <li>
+                                                                            <a href="javascript:void(0);">
+                                                                                <span class="list_icon">
+                                                                                    <svg fill="#000000" width="24px" height="24px" viewBox="0 -8 72 72" id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg"><title>file-text-o</title><path d="M47.76,36.76H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,0,0,0-2.16Z"/><path d="M47.76,22.6H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/><path d="M46.92,0H18.74A3.44,3.44,0,0,0,15.3,3.43V52.57A3.44,3.44,0,0,0,18.74,56H53.26a3.44,3.44,0,0,0,3.44-3.43V10.62Zm.81,5.14L52,9.79H47.73Zm6.08,47.43a.55.55,0,0,1-.55.55H18.74a.55.55,0,0,1-.55-.55V3.43a.54.54,0,0,1,.55-.54H44.85v8.35a1.45,1.45,0,0,0,1.44,1.44h7.52Z"/><path d="M47.76,29.62H23.28a1.08,1.08,0,1,0,0,2.16H47.76a1.08,1.08,0,1,0,0-2.16Z"/></svg>
+                                                                                </span>Document Name
+                                                                            </a>
+                                                                        </li>
+                                                                    </ul>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="modal_action">
+                                                            <a href="javascript:void(0);" class="theme-btn">Preview</a>
+                                                            <a href="javascript:void(0);" class="theme-btn">Download</a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="modal_bg"></div>
+                                                </div>
+                                            </div>
+                                            <div class="form_table_detail">
+                                                <ul class="charge_list">
+                                                    <li>Shipping Charges</li>
+                                                    <li>₹ 49</li>
+                                                    <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/check-icon.svg" alt="check icon"></span></li>
+                                                    <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/check-icon.svg" alt="check icon"></span></li>
+                                                </ul>
+                                                <ul class="charge_list">
+                                                    <li>Processing Charges</li>
+                                                    <li>₹ 150</li>
+                                                    <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/check-icon.svg" alt="check icon"></span></li>
+                                                    <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/check-icon.svg" alt="check icon"></span></li>
+                                                </ul>
+                                                <ul class="charge_list">
+                                                    <li>RTI Drafting Charges</li>
+                                                    <li>₹ 200</li>
+                                                    <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/check-icon.svg" alt="check icon"></span></li>
+                                                    <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/check-icon.svg" alt="check icon"></span></li>
+                                                </ul>
+                                                <ul class="charge_list">
+                                                    <li>Phone from RTI Expert</li>
+                                                    <li>₹ 200</li>
+                                                    <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/cross-icon.svg" alt="check icon"></span></li>
+                                                    <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/check-icon.svg" alt="check icon"></span></li>
+                                                </ul>
+                                                <ul class="charge_list option_list">
+                                                    <li>Choose An Option</li>
+                                                    <li><div class="charge_option custom_radio"><input type="radio" id="price-2" name="price-2"><label for="price-2">₹ 399</label></div></li>
+                                                    <li><div class="charge_option custom_radio"><input type="radio" id="price-3" name="price-2" checked><label for="price-3">₹ 599</label></div></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form_action_wrap">
+                                        <div class="form_action">
+                                            <div class="payment_icon">
+                                                <div class="razorpay">
+                                                    <img class="img-fluid" src="images/service-detail/razorpay.webp" alt="razorpay icon">
+                                                </div>
+                                                <div class="visa">
+                                                    <img class="img-fluid" src="images/service-detail/visa.webp" alt="visa icon">
+                                                </div>
+                                                <div class="paytm">
+                                                    <img class="img-fluid" src="images/service-detail/paytm.webp" alt="paytm icon">
+                                                </div>
+                                                <div class="mastercard">
+                                                    <img class="img-fluid" src="images/service-detail/master-card.webp" alt="mastercard icon">
+                                                </div>
+                                            </div>
+                                            <button type="submit" class="theme-btn"><span>Next</span></button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="thankyou_msg_wrap d-none">
+                            <div class="thankyou_msg">
+                                    <div class="thankyou_img">
+                                        <img class="img-fluid" src="images/service-detail/thankyou-img.webp" alt="">
+                                    </div>
+                                    <div class="thankyou_heading">
+                                        <h2>Thank you for filing your RTI application!</h2>
+                                    </div>
+                                    <div class="thankyou_app_msg"><span>Application No:</span> 1234567890</div>
+                                    <div class="thankyou_msg_detail">
+                                        <p>We appreciate your initiative and encourage you to continue making 
+                                            a positive impact through informed citizenship.</p>
+                                    </div>
+                                    <a class="theme-btn" href="javascript:void(0);"><span>Go to the Dashboard</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-3">
+                        <div class="service_sidebar">
+                            <div class="title">
+                                <h3>Why Choose File My RTI?</h3>
+                            </div>
+                            <ul class="sidebar_list">
+                                <li>
+                                    <span class="list_icon">
+                                        <img class="img-fluid" src="images/service-detail/profiles.webp" alt="profile icon">
+                                    </span>
+                                    <span class="list_content">Lorem ipsum dolor sit amet consectetur. Proin lacinia.</span>
+                                </li>
+                                <li>
+                                    <span class="list_icon">
+                                        <img class="img-fluid" src="images/service-detail/achieve-goal.webp" alt="profile icon">
+                                    </span>
+                                    <span class="list_content">Lorem ipsum dolor sit amet consectetur. Proin lacinia.</span>
+                                </li>
+                                <li>
+                                    <span class="list_icon">
+                                        <img class="img-fluid" src="images/service-detail/hassle-free.webp" alt="profile icon">
+                                    </span>
+                                    <span class="list_content">Lorem ipsum dolor sit amet consectetur. Proin lacinia.</span>
+                                </li>
+                            </ul>
+                            <ul class="support_list">
+                                <li>
+                                    <span class="list_icon">
+                                        <img class="img-fluid" src="images/call-support.png" alt="call support icon">
+                                    </span>
+                                    <span class="list_content">Support Team:</span>
+                                </li>
+                                <li>
+                                    <span class="list_icon">
+                                        <img class="img-fluid" src="images/service-detail/phone-icon.webp" alt="phone icon">
+                                    </span>
+                                    <span class="list_content">Phone No: 1234567890</span>
+                                </li>
+                                <li>
+                                    <span class="list_icon">
+                                        <img class="img-fluid" src="images/service-detail/mail-icon.webp" alt="mail icon">
+                                    </span>
+                                    <span class="list_content">Email: support@FileMyRTI.com</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- footer section start -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row footer_top">
+                <div class="col-12 col-sm-8">
+                    <div class="footer_logo">
+                        <a href="javaScript:void(0);"><img class="img-fluid" src="images/footer/footer-logo.webp" alt="Logo"></a>
+                        <p class="footer_tagline fs-24">India’s Simplest Way to File My RTI.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-4">
+                    <div class="footer_social">
+                        <ul>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/linkdin.webp" alt="Linkedin"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/facebook.webp" alt="Facebook"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/twitter.webp" alt="Twitter"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/insta.webp" alt="Instagram"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/youtube.webp" alt="YouTube"></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row footer_middle">
+                <div class="col-12 col-sm-8">
+                    <div class="row">
+                        <div class="col-12 col-sm-6">
+                            <div class="footer_info">
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/mdi_location.webp" alt="location icon">
+                                    </div>
+                                    <div class="li_text fs-20"># 202, Radhakrishna Residency, Kalyannagar Phase 3, Hyderabad - 500045.</div>
+                                </div>
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/ic_baseline-phone.webp" alt="call icon">
+                                    </div>
+                                    <div class="li_text fs-20"><a href="tel:+91 1234567890">+91 1234567890</a></div>
+                                </div>
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/material-symbols_mail.webp" alt="mail icon">
+                                    </div>
+                                    <div class="li_text fs-20"><a href="mailto:support@FileMyRTI.com">support@FileMyRTI.com</a></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="footer_nav">
+                                <div class="footer_heading fs-20 fw-700">Quick Links</div>
+                                <div class="footer_links">
+                                    <ul>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">File My RTI Now</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Services</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Who We Are</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Careers</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">My RTI</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Pricing</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Contact Us</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Open Forum</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-4">
+                    <div class="footer_subscribe">
+                        <div class="footer_heading fs-20 fw-700">Remain Updated</div>
+                        <form action="#">
+                            <input class="form-field" type="email" placeholder="Your Email Address">
+                            <button class="theme-btn fs-24"><span>Sign up</span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row footer_bottom">
+                <div class="col-12 col-sm-6">
+                    <p class="fs-20">Copyright @ 2024 A product of New AI Technologies</p>
+                </div>
+                <div class="col-12 col-sm-6">
+                    <div class="footer_terms">
+                        <a class="fs-20" href="jaavascript:void(0);">Terms & Conditions</a>
+                        <a class="fs-20" href="jaavascript:void(0);">Refund Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer section end -->
+     <script src="js/jquery.min.js"></script>
+     <script src="js/slick.min.js"></script> 
+     <script src="js/custom-script.js"></script> 
+</body>
+</html>

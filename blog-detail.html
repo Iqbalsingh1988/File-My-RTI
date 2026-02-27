@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Detail</title>
+    <link rel="stylesheet" href="css/custom-style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="row">
+                <div class="col-3">
+                    <a class="header_logo" href="javascript:void(0);">
+                        <img class="img-fluid" src="images/logo.webp" alt="logo">
+                    </a>
+                </div>
+                <div class="col-9">
+                    <div class="nav_wrapper">
+                        <ul class="menu">
+                            <li class="fs-24"><a href="javascript:void(0);">About RTI</a></li>
+                            <li class="fs-24 has-dropdown"><a href="javascript:void(0);">Services</a>
+                                <div class="mega_menu_wrapper">
+                                        <div class="container">
+                                            <ul class="mega_menu">
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Personal RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Complaint Tracking</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Marksheet Verification</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Answer Copy</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Passport Delay</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Income Tax Refund</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">FIR Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">EPF Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Pension Inquiry Tracking</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">IRCTC Payment & Refund Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Property Related RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Encumbrance Certificate</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Khasra / Pahani Records</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Mutation Related Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Link Documents</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Sale Deed Copies</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Land Survey Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Registration Refund Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Dharani (Telangana-specific land-related issues)</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Meebhoomi (Andhra Pradesh-specific land-related issues)</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Social RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">MP/MLA Fund Utilization</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Gram Panchayat Inquiry</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Fund Utilization</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Road Work Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Street Lights</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Toll Collection</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Municipality-Related</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Public Transportation</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Other RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Citizen Charter of  Government Offices</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Refunds from Government Offices/Departments</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Certified Copies from Government Offices/Departments</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">RTA-Related Queries</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">First RTI Appeal</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Second RTI Appeal</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                </div>
+                            </li>
+                            <li class="fs-24"><a href="javascript:void(0);">My RTI</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Pricing</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Blogs</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Team</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Contact Us</a></li>
+                            <li class="mobile_menu">
+                                <ul class="nav_menu">
+                                    <li class="fs-28"><a href="javascript:void(0);">Log in / Sign Up</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">File My RTI Now</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">My RTI</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">FAQs</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">Contact Us</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);"><span class="call"><img class="img-fluid" src="images/call-support.png" alt=""></span>Support Team</a></li>
+                                </ul>
+                                <ul class="nav_details">
+                                    <li class="fs-18">Email: <a href="mailto:support@FileMyRTI.com">support@FileMyRTI.com</a></li>
+                                    <li class="fs-18">Phone: <a href="tel:+91 1234567890">+91 1234567890</a></li>
+                                    <li class="fs-18">Mon - Sun : 9:00 AM to 7:00 PM</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a href="javascript:void(0);" class="nav_btn">
+                            <div class="toggler"></div>
+                        </a>
+                        <a href="javascript:void(0);" class="nav_btn_m">
+                            <div class="toggler"></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <header class="breadcrumb_banner">
+            <img class="img-fluid bg_img" src="images/blog-detail/blog_detail_banner.webp" alt="blog banner">
+                <div class="container">
+                    <div class="row banner_row">
+                        <div class="col-12 col-sm-12">
+                            <div class="breadcrumb">
+                               <ol>
+                                <li class="fs-24"><a href="javascript:void(0);">Home</a></li>
+                                <li class="fs-24"><a href="javascript:void(0);">Blog</a></li>
+                                <li class="fs-24 active">Detail</li>
+                               </ol>
+                            </div>
+                            <div class="breadcrumb_heading">
+                                <h1 class="title fs-72">Lorem ipsum dolor sit.</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </header>
+
+        <section class="blog_detail_section">
+            <div class="container">
+                <div class="row blog_row">
+                    <div class="col-12 col-sm-8">
+                        <div class="blog_post_wrap">
+                            <ul class="blog_post_list">
+                                <li class="blog_post_date">13th of Jan. 2023</li>
+                                <li class="blog_post_admin">By - Lorem ipsum dolor</li>
+                            </ul>
+                            <div class="blog_post_content">
+                                <h2>Lorem ipsum dolor sit amet.</h2>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean vitae arcu neque. an nisl nisl, bibendum non imperdiet blandit, ornare a leo. Duis sodales magna quis condbtum pulvinar. Suspendisse dignissim erat nibh, eget maximus turpis interdum non. Donec qus dolor dui. Mauris non felis sit amet eros aliquam viverra. Duis tincidunt mauris a neque feugiat, sed euismod ante ullamcorper. Aliquam ultrices leo vel enim faucibus, id punar nunc laoreet. Fusce vulputate eget metus id tempor. Etiam blandit eget lorem et laoreet. Fusce blandit erat eget gravida efficitur. Aenean porttitor ultricies nulla vel tincidunt. Mces porta nulla maximus elit accumsan, eget venenatis diam dapibus. Nullam efficitur erat id purus pharetra venenatis. In non tortor eu neque pharetra luctus. Nulla facilisi.</p>
+                                <p>Nam id nisl facilisis justo dignissim gravida rutrum non enim. Quisque accumsan dolor ac pharetra maximus. Duis convallis massa sit amet dignissim pulvinar. Vestibulum non est nisl. Cras tellus nisl, elementum vitae vulputate vitae, posuere sodales vitae massa. Curabitur dignissim elit et velit hendrerit, et placerat justo condimentum. Etiam neque nibh, sagittis quis nisl at, fringilla tristique lectus. Curabitur fringilla sollicitudin dapibus. Morbi quam est, ornare nec blandit vel, dictum ut tellus. Proin sit amet felis vulputate fels scelerisque vehicula at et ipsum. Quisque in elit a mauris bibendum auctor in sit amet nisi. Sed eget lacinia quam, eget condimentum neque. Nam semper dolor ac lectus lobortis facilisis. Nunc at ligula sed felis vehicula tincidunt.</p>
+                                <h3>Nam id nisl facilisis justo dignis sim.</h3>
+                                <p>Mauris non felis sit amet eros aliquam viverra. Duis tincidunt mauris a neque feugiat, sed euismod ante ullamcorper. Aliquam ultrices leo vel enim faucibus, id pulvinar nunc reet. Fusce vulputate eget metus id tempor. Etiam blandit eget lorem et laoreet. Fusce blandit erat eget gravida efficitur. Aenean porttitor ultricies nulla vel tincidunt. enas porta nulla ximus elit accumsan, eget venenatis diam dapibus. Nullam efficitur erat id purus pharra venenatis. In non tortor eu neque pharetra luctus. Nulla facilisi.</p>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean vitae arcu neque. Aenean nisl nisl, bibendum non imperdiet blandit, ornare a leo. Duis sodales magna quis condimentum pulvinar. Suspendisse dignissim erat nibh, eget maximus turpis interdum non. Donec quis dolor dui. Mauris non felis sit amet eros aliquam viverra. Duis tincidunt mauris a neque feugiat, sed euismod ante ullamcorper. Aliquam ultrices leo vel enim faucibus, id pulvinar nunc laoreet. Fusce vulputate eget metus id tempor. Etiam blandit eget lorem et laoreet. yge blandit erat eget gravida efficitur. Aenean porttitor ultricies nulla vel tincidunt. Maecenas porta nulla maximus elit accumsan, eget venenatis diam dapibus. Nullam efficitur erat id purus pharetra venenatis. In non tortor eu neque pharetra luctus. Nulla facilisi.</p>
+                                <p>Nam id nisl facilisis justo dignissim gravida rutrum non enim. Quisque accumsan dolor ac pharetra maximus. Duis convallis massa sit amet dignissim pulvinar. Vestibulum non est nisl. Cras tellus nisl, elementum vitae vulputate vitae, posuere sodales massa. Curabitur dignissim elit et velit hendrerit, et placerat justo condimentum. Etiam neque nibh, sagittis quis nisl at, fringilla tristique lectus. Curabitur fringilla sollicitudin dapibus. Morbi quam est, ornare nec blandit vel, dictum ut tellus. Proin sit amet felis vulputate felis scelerisque vehicula at et ipsum. Quisque in elit a mauris bibendum auctor in sit amet nisi. Sed eget lacinia quam, eget condimentum neque. Nam semper dolor ac lectus lobortis facilisis. Nunc at ligula sed felis vehicula tincidunt.</p>
+                                <h4>Lorem ipsum dolor sit amet, consect etadaaur vitae arcu neque  elit.</h4>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean vitae arcu neque. an nisl nisl, bibendum non imperdiet blandit, ornare a leo. Duis sodales magna quis contum pulvinar. Suspendisse dignissim erat nibh, eget maximus turpis interdum non. Donec quis dolor dui. Mauris non felis sit amet eros aliquam viverra. Duis tincidunt mauris a neque feugiat, sed euismod ante ullamcorper. Aliquam ultrices leo vel enim faucibus, id pulvinar nunc laoreet.</p>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean vitae arcu neque. Aenean nisl nisl, bibendum non imperdiet blandit, ornare a leo. Duis sodales magna quis condimentum pulvinar. Suspendisse dignissim erat nibh, eget maximus turpis interdum non. Donec quis dolor dui. Mauris non felis sit amet eros aliquam viverra. Duis tincidunt mauris a neque feugiat, sed euismod ante ullamcorper. Aliquam ultrices leo vel enim faucibus, id pulvinar nunc laoreet.</p>
+                            </div>
+
+                            <div class="blog_post_share_wrap">
+                                <div class="blog_post_share">
+                                    <div class="blog_share_heading">Share :</div>
+                                    <ul class="blog_share_list">
+                                        <li><a href="javascript:void(0);"><img class="img-fluid" src="images/blog-detail/fb_icon.webp" alt=""></a></li>
+                                        <li><a href="javascript:void(0);"><img class="img-fluid" src="images/blog-detail/twitterx_icon.webp" alt=""></a></li>
+                                        <li><a href="javascript:void(0);"><img class="img-fluid" src="images/blog-detail/linkedin_icon.webp" alt=""></a></li>
+                                        <li><a href="javascript:void(0);"><img class="img-fluid" src="images/blog-detail/email_link_icon.webp" alt=""></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="blog_post_comment_wrap">
+                                <div class="blog_post_wrap">
+                                    <div class="blog_post_heading">
+                                        <h5>Post a comment</h5>
+                                    </div>
+                                    <div class="comment_form_area">
+                                        <div class="comment_form">
+                                            <form action="">
+                                                <div class="form_item col_2">
+                                                    <div class="form_item">
+                                                        <input class="form_field" type="text" name="f_name" id="" placeholder="First Name">
+                                                    </div>
+                                                    <div class="form_item">
+                                                        <input class="form_field" type="text" name="l_name" id="" placeholder="Last Name">
+                                                    </div>
+                                                </div>
+                                                <div class="form_item">
+                                                    <input class="form_field" type="email" name="email" id="" placeholder="E-mail">
+                                                </div>
+                                                <div class="form_item">
+                                                    <textarea class="form_field" rows="3" type="text" name="study_year" id="" placeholder="Comment"></textarea>
+                                                </div>
+                                                <button type="submit" class="theme-btn"><span>Submit</span></button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-4">
+                        <div class="topic_wrap">
+                            <div class="topic_area">
+                                <div class="topic_heading">
+                                    <h5 class="heading">Topics</h5>
+                                </div>
+                                <div class="topic_list_wrap">
+                                    <ul class="topic_list">
+                                        <li class="topic_item active"><a href="javascript:void(0);">Lorem ipsum sit</a></li>
+                                        <li class="topic_item"><a href="javascript:void(0);">Lorem ipsum dolor sit </a></li>
+                                        <li class="topic_item"><a href="javascript:void(0);">Lorem ipsum sit</a></li>
+                                        <li class="topic_item"><a href="javascript:void(0);">Lorem ipsum dolor sit arcu</a></li>
+                                        <li class="topic_item"><a href="javascript:void(0);">Lorem ipsum sit</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="related_blog_wrap">
+                            <div class="related_blog_area">
+                                <div class="related_blog_heading">
+                                    <h5 class="heading">Other related blogs </h5>
+                                </div>
+                                <div class="related_blog_list_wrap">
+                                    <ul class="related_blog_list">
+                                        <li class="related_blog_item active"><a href="javascript:void(0);">Lorem ipsum dolor sit amet, cosect etadaaur vitae arc  elit.</a></li>
+                                        <li class="related_blog_item"><a href="javascript:void(0);">Lorem ipsum dolor sit amet, cosect vitae arc  elit.</a></li>
+                                        <li class="related_blog_item"><a href="javascript:void(0);">Lorem ipsum dolor sit amet, cosect vitae arc  elit.</a></li>
+                                        <li class="related_blog_item"><a href="javascript:void(0);">Lorem ipsum dolor sit amet, cosect vitae arc  elit.</a></li>
+                                        <li class="related_blog_item"><a href="javascript:void(0);">Lorem ipsum dolor sit amet, cosect vitae arc  elit.</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+        
+        <section class="cta_section">
+            <div class="cta_bg">
+                <img class="cta_bg_img bg_img" src="images/cta_bg.webp" alt="cta bg">
+                <div class="container">
+                    <div class="cta_text">
+                        <div class="section_heading">
+                            <h4 class="fs-56 fw-700">Bringing transparency closer, one RTI at a time.</h4>
+                        </div>
+                        <a href="javascipt:void(0);" class="theme-btn"><span>File My RTI Now</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer section start -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row footer_top">
+                <div class="col-12 col-sm-8">
+                    <div class="footer_logo">
+                        <a href="javaScript:void(0);"><img class="img-fluid" src="images/footer/footer-logo.webp" alt="Logo"></a>
+                        <p class="footer_tagline fs-24">India’s Simplest Way to File My RTI.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-4">
+                    <div class="footer_social">
+                        <ul>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/linkdin.webp" alt="Linkedin"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/facebook.webp" alt="Facebook"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/twitter.webp" alt="Twitter"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/insta.webp" alt="Instagram"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/youtube.webp" alt="YouTube"></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row footer_middle">
+                <div class="col-12 col-sm-8">
+                    <div class="row">
+                        <div class="col-12 col-sm-6">
+                            <div class="footer_info">
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/mdi_location.webp" alt="location icon">
+                                    </div>
+                                    <div class="li_text fs-20"># 202, Radhakrishna Residency, Kalyannagar Phase 3, Hyderabad - 500045.</div>
+                                </div>
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/ic_baseline-phone.webp" alt="call icon">
+                                    </div>
+                                    <div class="li_text fs-20"><a href="tel:+91 1234567890">+91 1234567890</a></div>
+                                </div>
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/material-symbols_mail.webp" alt="mail icon">
+                                    </div>
+                                    <div class="li_text fs-20"><a href="mailto:support@FileMyRTI.com">support@FileMyRTI.com</a></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="footer_nav">
+                                <div class="footer_heading fs-20 fw-700">Quick Links</div>
+                                <div class="footer_links">
+                                    <ul>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">File My RTI Now</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Services</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Who We Are</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Careers</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">My RTI</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Pricing</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Contact Us</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Open Forum</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-4">
+                    <div class="footer_subscribe">
+                        <div class="footer_heading fs-20 fw-700">Remain Updated</div>
+                        <form action="#">
+                            <input class="form-field" type="email" placeholder="Your Email Address">
+                            <button class="theme-btn fs-24"><span>Sign up</span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row footer_bottom">
+                <div class="col-12 col-sm-6">
+                    <p class="fs-20">Copyright @ 2024 A product of New AI Technologies</p>
+                </div>
+                <div class="col-12 col-sm-6">
+                    <div class="footer_terms">
+                        <a class="fs-20" href="jaavascript:void(0);">Terms & Conditions</a>
+                        <a class="fs-20" href="jaavascript:void(0);">Refund Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer section end -->
+     <script src="js/jquery.min.js"></script>
+     <script src="js/slick.min.js"></script> 
+     <script src="js/custom-script.js"></script> 
+</body>
+</html>

@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/custom-style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="row">
+                <div class="col-3">
+                    <a class="header_logo" href="javascript:void(0);">
+                        <img class="img-fluid" src="images/logo.webp" alt="logo">
+                    </a>
+                </div>
+                <div class="col-9">
+                    <div class="nav_wrapper">
+                        <ul class="menu">
+                            <li class="fs-24"><a href="javascript:void(0);">About RTI</a></li>
+                            <li class="fs-24 has-dropdown"><a href="javascript:void(0);">Services</a>
+                                <div class="mega_menu_wrapper">
+                                        <div class="container">
+                                            <ul class="mega_menu">
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Personal RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Complaint Tracking</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Marksheet Verification</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Answer Copy</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Passport Delay</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Income Tax Refund</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">FIR Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">EPF Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Pension Inquiry Tracking</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">IRCTC Payment & Refund Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Property Related RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Encumbrance Certificate</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Khasra / Pahani Records</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Mutation Related Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Link Documents</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Sale Deed Copies</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Land Survey Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Registration Refund Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Dharani (Telangana-specific land-related issues)</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Meebhoomi (Andhra Pradesh-specific land-related issues)</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Social RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">MP/MLA Fund Utilization</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Gram Panchayat Inquiry</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Fund Utilization</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Road Work Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Street Lights</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Toll Collection</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Municipality-Related</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Public Transportation</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Other RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Citizen Charter of  Government Offices</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Refunds from Government Offices/Departments</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Certified Copies from Government Offices/Departments</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">RTA-Related Queries</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">First RTI Appeal</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Second RTI Appeal</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                </div>
+                            </li>
+                            <li class="fs-24"><a href="javascript:void(0);">My RTI</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Pricing</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Blogs</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Team</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Contact Us</a></li>
+                            <li class="mobile_menu">
+                                <ul class="nav_menu">
+                                    <li class="fs-28"><a href="javascript:void(0);">Log in / Sign Up</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">File My RTI Now</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">My RTI</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">FAQs</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">Contact Us</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);"><span class="call"><img class="img-fluid" src="images/call-support.png" alt=""></span>Support Team</a></li>
+                                </ul>
+                                <ul class="nav_details">
+                                    <li class="fs-18">Email: <a href="mailto:support@FileMyRTI.com">support@FileMyRTI.com</a></li>
+                                    <li class="fs-18">Phone: <a href="tel:+91 1234567890">+91 1234567890</a></li>
+                                    <li class="fs-18">Mon - Sun : 9:00 AM to 7:00 PM</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a href="javascript:void(0);" class="nav_btn">
+                            <div class="toggler"></div>
+                        </a>
+                        <a href="javascript:void(0);" class="nav_btn_m">
+                            <div class="toggler"></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <header class="breadcrumb_banner bg_none">
+            <img class="img-fluid bg_img" src="images/contact/contact-banner.webp" alt="contact us banner">
+                <div class="container">
+                    <div class="row banner_row">
+                        <div class="col-12 col-sm-12">
+                            <div class="breadcrumb">
+                               <ol>
+                                <li class="fs-24"><a href="javascript:void(0);">Home</a></li>
+                                <li class="fs-24 active">My RTI</li>
+                               </ol>
+                            </div>
+                            <div class="breadcrumb_heading">
+                                <h1 class="title fs-72">Contact Us</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </header>
+
+        <section class="contact_section dbtab_section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-sm-4">
+                        <div class="contact_faq_wrapper">
+                            <ul class="contact_faq_list">
+                                <li class="contact_faq_item">
+                                    <span class="shape"></span>
+                                    <a class="faq_list_item" href="#tab1">Application Status</a>
+                                </li>
+                                <li class="contact_faq_item">
+                                    <span class="shape"></span>
+                                    <a class="faq_list_item" href="#tab2">RTI Application</a>
+                                </li>
+                                <li class="contact_faq_item">
+                                    <span class="shape"></span>
+                                    <a class="faq_list_item" href="#tab3">Your Profile</a>
+                                </li>
+                                <li class="contact_faq_item">
+                                    <span class="shape"></span>
+                                    <a class="faq_list_item" href="#tab4">Download</a>
+                                </li>
+                                <li class="contact_faq_item">
+                                    <span class="shape"></span>
+                                    <a class="faq_list_item" href="#tab5">Payment Info & Invoice</a>
+                                </li>
+                                <li class="contact_faq_item">
+                                    <span class="shape"></span>
+                                    <a class="faq_list_item" href="#tab6">First Appeal</a>
+                                </li>
+                                <li class="contact_faq_item">
+                                    <span class="shape"></span>
+                                    <a class="faq_list_item" href="#tab7">Second Appeal</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-8">
+                        <div class="section_heading">
+                            <h2>Application No: 1234567</h2>
+                        </div>
+                        <div class="contact_wrapper db_tab_wrapper">
+                            <div class="contact_faq">
+                                <div class="contact_faq_tab_content customer_accordion">
+                                    <a class="c_accord_item" href="#tab1" data-id="tab1">Application Status</a>
+                                    <div id="tab1" class="contact_faq_tab active">
+                                        <div class="application_status">
+                                            <div class="db_tab_heading">
+                                                <h2>Application Status</h2>
+                                            </div>
+                                            <div class="db_tab_status">
+                                                <div class="form_table_detail">
+                                                    <ul class="charge_list">
+                                                        <li>Description</li>
+                                                        <li>Date</li>
+                                                        <li>Status</li>
+                                                    </ul>
+                                                    <ul class="charge_list">
+                                                        <li>RTI Application registered date</li>
+                                                        <li>29/10/24</li>
+                                                        <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/check-icon.svg" alt="check icon"></span></li>
+                                                    </ul>
+                                                    <ul class="charge_list">
+                                                        <li>RTI Application filed date</li>
+                                                        <li></li>
+                                                        <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/cross-icon.svg" alt="check icon"></span></li>
+                                                    </ul>
+                                                    <ul class="charge_list">
+                                                        <li>Expected reply from PIO</li>
+                                                        <li></li>
+                                                        <li><span class="check_icon_wrapper"><img class="img-fluid" src="images/service-detail/cross-icon.svg" alt="check icon"></span></li>
+                                                    </ul>
+                                                </div>
+                                                <ul class="status_bar">
+                                                    <li class="active done">
+                                                        <div class="bar_item">
+                                                            <div class="number">
+                                                                <div class="bar_icon">
+                                                                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="19" viewBox="0 0 26 19" fill="none">
+                                                                <path d="M1.8 9.8001L9.2672 17.0001L24.2 2.6001" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                                </svg>
+                                                                </div>
+                                                                <div class="bar_number">1</div>
+                                                            </div>
+                                                            <span>Started</span>
+                                                        </div>
+                                                    </li>
+                                                    <li class="active">
+                                                        <div class="bar_item">
+                                                            <div class="number">
+                                                                <div class="bar_icon">
+                                                                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="19" viewBox="0 0 26 19" fill="none">
+                                                                <path d="M1.8 9.8001L9.2672 17.0001L24.2 2.6001" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                                </svg>
+                                                                </div>
+                                                                <div class="bar_number">2</div>
+                                                            </div>
+                                                            <span>Approval</span>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="bar_item">
+                                                            <div class="number">
+                                                                <div class="bar_icon">
+                                                                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="19" viewBox="0 0 26 19" fill="none">
+                                                                <path d="M1.8 9.8001L9.2672 17.0001L24.2 2.6001" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                                </svg>
+                                                                </div>
+                                                                <div class="bar_number">3</div>
+                                                            </div>
+                                                            <span>Filed</span>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                                <div class="status_bottom">
+                                                    <div class="note">
+                                                        <p>*Please approve your drafted RTI Application</p>
+                                                    </div>
+                                                    <div class="db_tab_status_action">
+                                                        <a href="javascript:void(0);" class="theme-btn"><span>Approve RTI</span></a>
+                                                    </div>
+                                                </div>
+                                                <div class="track_wrap">
+                                                    <div class="track_no">Postal Tracking No: <a href="javascript:void(0);">EK007479055IN</a></div>
+                                                    <div class="track_note">
+                                                        <p><strong>NOTE:</strong> As per the RTI Act, 2005, the information should reach you within 30 days of filing. In majority of the cases information reaches only after 40-50 days.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <a class="c_accord_item" href="#tab2" data-id="tab2">RTI Application</a>
+                                    <div id="tab2" class="contact_faq_tab">
+                                        <div class="rti_application">
+                                            <div class="db_tab_heading">
+                                                <h2>RTI Application Details</h2>
+                                            </div>
+                                            <div class="faq_item_wrap db_tab_form_wrap">
+                                                <div class="db_item_wrap">
+                                                    <div class="form_item">
+                                                        <label for="first_name">First Name</label>
+                                                        <input class="form_field" type="text" name="first_name" id="" placeholder="First Name" required="">
+                                                    </div>
+                                                    <div class="form_item">
+                                                        <label for="last_name">Last Name</label>
+                                                        <input class="form_field" type="text" name="last_name" id="" placeholder="Last Name" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap">
+                                                    <div class="form_item">
+                                                        <label for="first_name">Email</label>
+                                                        <input class="form_field" type="email" name="" id="" placeholder="Enter Your Email" required="">
+                                                    </div>
+                                                    <div class="form_item">
+                                                        <label for="last_name">Phone Number</label>
+                                                        <input class="form_field" type="tel" name="" id="" placeholder="Enter Your Number" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap">
+                                                    <div class="form_item">
+                                                        <label for="first_name">Your Address</label>
+                                                        <textarea class="form_field" name="" id=""></textarea>
+                                                    </div>
+                                                    <div class="form_item">
+                                                        <label for="last_name">PIO Address</label>
+                                                        <textarea class="form_field" name="" id=""></textarea>
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap single">
+                                                    <div class="form_item">
+                                                        <label for="first_name">Subject</label>
+                                                        <input class="form_field" type="text" name="" id="" placeholder="Enter Your Email" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap single">
+                                                    <div class="form_item">
+                                                        <label for="first_name">Application</label>
+                                                        <textarea class="form_field textarea" name="" id=""></textarea>
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap">
+                                                    <div class="note">
+                                                        <p>Note: Please do only minor notification. We will generate your application and send it for approval.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="form_action_wrap">
+                                                    <div class="form_action">
+                                                        <button type="submit" class="theme-btn"><span>Submit Edited Application</span></button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="review_application">
+                                            <div class="db_tab_heading">
+                                                <h2>Review Your Application: Check Your Drafted RTI</h2>
+                                            </div>
+                                            <div class="db_tab_review">
+                                                <div class="review_wrap">
+                                                    <div class="review">
+                                                        <img class="img-fluid" src="images/dashboard/sample-rti-application.webp" alt="">
+                                                        <img class="img-fluid" src="images/dashboard/sample-rti-application.webp" alt="">
+                                                    </div>
+                                                </div>
+                                                <div class="review_action">
+                                                    <a href="javascript:void(0);" class="theme-btn"><span>Download PDF</span></a>
+                                                </div>
+                                                <ol class="review_option">
+                                                    <li class="option_no"><span>Edit if Needed - Click "<a href="javascript:void(0);">Edit</a>" to Make Changes</span></li>
+                                                    <li class="option_no"><span>Proceed to Sign - If Satisfied, Click</span><a href="javascript:void(0);" class="theme-btn"><span>Proceed for Signing</span></a></li>
+                                                </ol>
+                                            </div>
+                                        </div>
+                                        <div class="review_application query_form">
+                                            <div class="db_tab_heading">
+                                                <h2>RTI Application Details</h2>
+                                            </div>
+                                            <div class="faq_item_wrap db_tab_form_wrap">
+                                                <div class="db_item_wrap">
+                                                    <div class="form_item">
+                                                        <label for="first_name">First Name</label>
+                                                        <input class="form_field" type="text" name="first_name" id="" placeholder="First Name" required="">
+                                                    </div>
+                                                    <div class="form_item">
+                                                        <label for="last_name">Last Name</label>
+                                                        <input class="form_field" type="text" name="last_name" id="" placeholder="Last Name" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap">
+                                                    <div class="form_item">
+                                                        <label for="first_name">Email</label>
+                                                        <input class="form_field" type="email" name="" id="" placeholder="Enter Your Email" required="">
+                                                    </div>
+                                                    <div class="form_item">
+                                                        <label for="last_name">Phone Number</label>
+                                                        <input class="form_field" type="tel" name="" id="" placeholder="Enter Your Number" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap single">
+                                                    <div class="form_item">
+                                                        <label for="first_name">Additional Information</label>
+                                                        <input class="form_field" type="text" name="" id="" placeholder="Enter Your Email" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap">
+                                                    <div class="form_item query_field_item">
+                                                        <label for="first_name">Lawyer Query</label>
+                                                        <textarea class="form_field" name="" id=""></textarea>
+                                                    </div>
+                                                    <div class="form_item query_field_item">
+                                                        <label for="last_name">Enter Your Reply</label>
+                                                        <textarea class="form_field" name="" id=""></textarea>
+                                                    </div>
+                                                </div>
+                                                <div class="form_action_wrap">
+                                                    <div class="form_action">
+                                                        <a href="javascript:void(0);" class="theme-btn"><span>Attachment</span></a>
+                                                        <a href="javascript:void(0);" class="theme-btn"><span>Submit</span></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="signing_procedure">
+                                            <div class="db_tab_heading">
+                                                <h2>Signing Procedure</h2>
+                                            </div>
+                                            <div class="db_tab_signing">
+                                                <div class="signing_wrap">
+                                                    <div class="contact_option custom_radio">
+                                                        <input type="radio" id="rti_yes" name="rti_option" checked="">
+                                                        <label for="rti_yes">Manual</label>
+                                                        <div class="sign_area_wrap">
+                                                            <div class="sign_area">
+                                                                <div class="sign_img">
+                                                                    <img class="img-fluid uploaded-signature" src="images/dashboard/signature.jpg" alt="">
+                                                                </div>
+                                                                <input accept="image/*" class="upload-signature" type="file">
+                                                            </div>
+                                                            <a href="javascript:void(0);" class="theme-btn"><span>Submit Signature</span></a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="contact_option custom_radio">
+                                                        <input type="radio" id="rti_no" name="rti_option" checked="">
+                                                        <label for="rti_no">Upload Scanned Signature</label>
+                                                        <div class="sign_area_wrap">
+                                                            <div class="upload_area drop-area" id="drop-area">
+                                                                <div class="upload_wrap">
+                                                                    <img class="img-fluid" src="images/dashboard/upload-icon.webp" alt="">
+                                                                    <p>Drag and drop response received from PIO or <label>Choose File</label></p>
+                                                                    <div class="upload_img_wrap"></div>
+                                                                </div>
+                                                                <input id="fileElem" accept="image/*" class="upload_inputfile" type="file" multiple="">
+                                                            </div>
+                                                            <div class="preview" id="preview"></div>
+                                                            <a href="javascript:void(0);" class="theme-btn"><span>Submit</span></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <a class="c_accord_item" href="#tab3" data-id="tab3">Your Profile</a>
+                                    <div id="tab3" class="contact_faq_tab">
+                                        <div class="rti_application rti_profile">
+                                            <div class="db_tab_heading">
+                                                <h2>Your Profile</h2>
+                                            </div>
+                                            <div class="faq_item_wrap db_tab_form_wrap">
+                                                <div class="db_item_wrap">
+                                                    <div class="form_item">
+                                                        <label for="first_name">First Name</label>
+                                                        <input class="form_field" type="text" name="first_name" id="" placeholder="First Name" required="">
+                                                    </div>
+                                                    <div class="form_item">
+                                                        <label for="last_name">Last Name</label>
+                                                        <input class="form_field" type="text" name="last_name" id="" placeholder="Last Name" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap">
+                                                    <div class="form_item">
+                                                        <label for="first_name">Email</label>
+                                                        <input class="form_field" type="email" name="" id="" placeholder="Enter Your Email" required="">
+                                                    </div>
+                                                    <div class="form_item">
+                                                        <label for="last_name">Phone Number</label>
+                                                        <input class="form_field" type="tel" name="" id="" placeholder="Enter Your Number" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap single">
+                                                    <div class="form_item">
+                                                        <label for="first_name">Address</label>
+                                                        <textarea class="form_field" name="" id=""></textarea>
+                                                    </div>
+                                                </div>
+                                                <div class="db_item_wrap">
+                                                    <div class="note">
+                                                        <p>Sorry! You can't change your details at this stage.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <a class="c_accord_item" href="#tab4" data-id="tab4">Download</a>
+                                    <div id="tab4" class="contact_faq_tab">
+                                        <div class="rti_download">
+                                            <div class="db_tab_heading">
+                                                <h2>Download RTI Application</h2>
+                                            </div>
+                                           <ul class="rti_documents_ul">
+                                                <li class="rti_document_list">
+                                                    <div class="doc_name">
+                                                        <img class="img-fluid" src="images/dashboard/download-application.webp" alt="">
+                                                        <div class="doc_content">Your RTI Application</div>
+                                                    </div>
+                                                    <div class="doc_action">
+                                                        <a class="theme-btn" href="javascript:void(0);"><span>Download RTI</span></a>
+                                                    </div>
+                                                </li>
+                                                <li class="rti_document_list">
+                                                    <div class="doc_name">
+                                                        <img class="img-fluid" src="images/dashboard/attachment-document.webp" alt="">
+                                                        <div class="doc_content">Document(s) Attached to Application </div>
+                                                    </div>
+                                                    <div class="doc_action">
+                                                        <a class="theme-btn disabled" href="javascript:void(0);"><span>No Document</span></a>
+                                                    </div>
+                                                </li>
+                                           </ul>
+                                           <div class="track_wrap">
+                                                <div class="track_note">
+                                                    <p><strong>NOTE:</strong> Your application goes through lot of changes during the filing process. Your downloaded file may change later.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <a class="c_accord_item" href="#tab5" data-id="tab5">Payment Info & Invoice</a>
+                                    <div id="tab5" class="contact_faq_tab">
+                                        <div class="rti_invoice">
+                                            <div class="db_tab_heading">
+                                                <h2>Payment Info & Invoice</h2>
+                                            </div>
+                                           <ul class="rti_documents_ul">
+                                                <li class="rti_document_list">
+                                                    <div class="doc_name">
+                                                        <img class="img-fluid" src="images/dashboard/invoice-icon.webp" alt="">
+                                                        <div class="doc_content">RTI Application Invoice</div>
+                                                    </div>
+                                                    <div class="doc_action">
+                                                        <a class="theme-btn" href="javascript:void(0);"><span>Download Invoice</span></a>
+                                                    </div>
+                                                </li>
+                                                <li class="rti_document_list">
+                                                    <div class="doc_name">
+                                                        <img class="img-fluid" src="images/dashboard/invoice-icon.webp" alt="">
+                                                        <div class="doc_content">RTI First Appeal Invoice</div>
+                                                    </div>
+                                                    <div class="doc_action">
+                                                        <a class="theme-btn" href="javascript:void(0);"><span>Download Invoice</span></a>
+                                                    </div>
+                                                </li>
+                                                <li class="rti_document_list">
+                                                    <div class="doc_name">
+                                                        <img class="img-fluid" src="images/dashboard/invoice-icon.webp" alt="">
+                                                        <div class="doc_content">RTI Second Appeal Invoice</div>
+                                                    </div>
+                                                    <div class="doc_action">
+                                                        <a class="theme-btn" href="javascript:void(0);"><span>Download Invoice</span></a>
+                                                    </div>
+                                                </li>
+                                           </ul>
+                                        </div>
+                                    </div>
+                                    <a class="c_accord_item" href="#tab6" data-id="tab6">First Appeal</a>
+                                    <div id="tab6" class="contact_faq_tab">
+                                        <div class="rti_appeal">
+                                            <div class="db_tab_heading">
+                                                <h2>First Appeal</h2>
+                                            </div>
+                                            <div class="appeal_wrap">
+                                                <div class="appeal_info">
+                                                    <div class="appeal_heading">
+                                                        <h4>What is First Appeal?</h4>
+                                                    </div>
+                                                    <div class="appeal_content">
+                                                        <p>According to the RTI Act, if a response is unsatisfactory or delayed beyond 30 days, you have the right to file a First Appeal. This ensures your application is reviewed by a higher authority within the same department.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="appeal_info">
+                                                    <div class="appeal_heading">
+                                                        <h4>Apply for First Appeal after 12/01/2025</h4>
+                                                    </div>
+                                                </div>
+                                                <div class="appeal_info with_input">
+                                                    <div class="appeal_heading">
+                                                        <h4>Did you receive response for your First Appeal?</h4>
+                                                    </div>
+                                                    <div class="custom_radio">
+                                                        <input type="radio" id="fappeal_yes" name="appeal_option_f" checked="">
+                                                        <label for="fappeal_yes">Yes</label>
+                                                    </div>
+                                                    <div class="custom_radio">
+                                                        <input type="radio" id="fappeal_no" name="appeal_option_f">
+                                                        <label for="fappeal_no">No</label>
+                                                    </div>
+                                                </div>
+                                                <div class="upload_area">
+                                                    <div class="upload_wrap">
+                                                        <div class="icon_wrap">
+                                                            <img class="img-fluid" src="images/dashboard/upload-icon.webp" alt="">
+                                                        </div>
+                                                        <p>Drag and drop response received from PIO or <label>Choose File<input class="upload_inputfile" type="file" multiple="" data-max_length="5"></p>
+                                                        <div class="upload_img_wrap"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="db_tab_form">
+                                                <div class="db_item_wrap single">
+                                                    <div class="form_item">
+                                                        <input class="form_field" type="text" name="" id="" placeholder="Type your reason here (request to provide in English)" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_tab_status_action">
+                                                    <a href="javascript:void(0);" class="theme-btn"><span>Proceed Payment</span></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <a class="c_accord_item" href="#tab7" data-id="tab7">Second Appeal</a>
+                                    <div id="tab7" class="contact_faq_tab">
+                                        <div class="rti_appeal">
+                                            <div class="db_tab_heading">
+                                                <h2>What is Second Appeal?</h2>
+                                            </div>
+                                            <div class="appeal_wrap">
+                                                <div class="appeal_info">
+                                                    <div class="appeal_heading">
+                                                        <h4>What is Second Appeal?</h4>
+                                                    </div>
+                                                    <div class="appeal_content">
+                                                        <p>If the First Appeal didn't yield a satisfactory outcome, the RTI Act empowers you to file a Second Appeal with the Central Information Commission (CIC) or State Information Commission (SIC). This is your final step to seek justice and transparency.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="appeal_info">
+                                                    <div class="appeal_heading">
+                                                        <h4>Apply for Second Appeal after 12/01/2025</h4>
+                                                    </div>
+                                                </div>
+                                                <div class="appeal_info with_input">
+                                                    <div class="appeal_heading">
+                                                        <h4>Did you receive response for your First Appeal?</h4>
+                                                    </div>
+                                                    <div class="custom_radio">
+                                                        <input type="radio" id="sappeal_yes" name="appeal_option_s" checked="">
+                                                        <label for="sappeal_yes">Yes</label>
+                                                    </div>
+                                                    <div class="custom_radio">
+                                                        <input type="radio" id="sappeal_no" name="appeal_option_s">
+                                                        <label for="sappeal_no">No</label>
+                                                    </div>
+                                                </div>
+                                                <div class="upload_area">
+                                                    <div class="upload_wrap">
+                                                        <div class="icon_wrap">
+                                                            <img class="img-fluid" src="images/dashboard/upload-icon.webp" alt="">
+                                                        </div>
+                                                        <p>Drag and drop Your First Appeal response or <label>Choose File<input class="upload_inputfile" type="file" multiple="" data-max_length="5"></label></p>
+                                                        <div class="upload_img_wrap"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="db_tab_form">
+                                                <div class="db_item_wrap single">
+                                                    <div class="form_item">
+                                                        <input class="form_field" type="text" name="" id="" placeholder="Type your reason here (request to provide in English)" required="">
+                                                    </div>
+                                                </div>
+                                                <div class="db_tab_status_action">
+                                                    <a href="javascript:void(0);" class="theme-btn"><span>Proceed Payment</span></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+       
+        
+    </main>
+
+    <!-- footer section start -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row footer_top">
+                <div class="col-12 col-sm-8">
+                    <div class="footer_logo">
+                        <a href="javaScript:void(0);"><img class="img-fluid" src="images/footer/footer-logo.webp" alt="Logo"></a>
+                        <p class="footer_tagline fs-24">India’s Simplest Way to File My RTI.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-4">
+                    <div class="footer_social">
+                        <ul>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/linkdin.webp" alt="Linkedin"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/facebook.webp" alt="Facebook"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/twitter.webp" alt="Twitter"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/insta.webp" alt="Instagram"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/youtube.webp" alt="YouTube"></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row footer_middle">
+                <div class="col-12 col-sm-8">
+                    <div class="row">
+                        <div class="col-12 col-sm-6">
+                            <div class="footer_info">
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/mdi_location.webp" alt="location icon">
+                                    </div>
+                                    <div class="li_text fs-20"># 202, Radhakrishna Residency, Kalyannagar Phase 3, Hyderabad - 500045.</div>
+                                </div>
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/ic_baseline-phone.webp" alt="call icon">
+                                    </div>
+                                    <div class="li_text fs-20"><a href="tel:+91 1234567890">+91 1234567890</a></div>
+                                </div>
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/material-symbols_mail.webp" alt="mail icon">
+                                    </div>
+                                    <div class="li_text fs-20"><a href="mailto:support@FileMyRTI.com">support@FileMyRTI.com</a></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="footer_nav">
+                                <div class="footer_heading fs-20 fw-700">Quick Links</div>
+                                <div class="footer_links">
+                                    <ul>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">File My RTI Now</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Services</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Who We Are</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Careers</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">My RTI</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Pricing</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Contact Us</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Open Forum</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-4">
+                    <div class="footer_subscribe">
+                        <div class="footer_heading fs-20 fw-700">Remain Updated</div>
+                        <form action="#">
+                            <input class="form-field" type="email" placeholder="Your Email Address">
+                            <button class="theme-btn fs-24"><span>Sign up</span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row footer_bottom">
+                <div class="col-12 col-sm-6">
+                    <p class="fs-20">Copyright @ 2024 A product of New AI Technologies</p>
+                </div>
+                <div class="col-12 col-sm-6">
+                    <div class="footer_terms">
+                        <a class="fs-20" href="jaavascript:void(0);">Terms & Conditions</a>
+                        <a class="fs-20" href="jaavascript:void(0);">Refund Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer section end -->
+     <script src="js/jquery.min.js"></script>
+     <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>  -->
+     <script src="js/slick.min.js"></script> 
+     <script src="js/custom-script.js"></script> 
+</body>
+</html>

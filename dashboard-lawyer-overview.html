@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/custom-style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="row">
+                <div class="col-3">
+                    <a class="header_logo" href="javascript:void(0);">
+                        <img class="img-fluid" src="images/logo.webp" alt="logo">
+                    </a>
+                </div>
+                <div class="col-9">
+                    <div class="nav_wrapper">
+                        <ul class="menu">
+                            <li class="fs-24"><a href="javascript:void(0);">About RTI</a></li>
+                            <li class="fs-24 has-dropdown"><a href="javascript:void(0);">Services</a>
+                                <div class="mega_menu_wrapper">
+                                        <div class="container">
+                                            <ul class="mega_menu">
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Personal RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Complaint Tracking</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Marksheet Verification</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Answer Copy</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Passport Delay</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Income Tax Refund</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">FIR Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">EPF Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Pension Inquiry Tracking</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">IRCTC Payment & Refund Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Property Related RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Encumbrance Certificate</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Khasra / Pahani Records</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Mutation Related Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Link Documents</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Sale Deed Copies</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Land Survey Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Registration Refund Issues</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Dharani (Telangana-specific land-related issues)</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Meebhoomi (Andhra Pradesh-specific land-related issues)</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Social RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">MP/MLA Fund Utilization</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Gram Panchayat Inquiry</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Fund Utilization</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Road Work Status</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Street Lights</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Toll Collection</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Municipality-Related</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Public Transportation</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="has-dropdown"><a class="fs-28" href="javascript:void(0);">Other RTI</a>
+                                                    <ul>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Citizen Charter of  Government Offices</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Refunds from Government Offices/Departments</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Certified Copies from Government Offices/Departments</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">RTA-Related Queries</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">First RTI Appeal</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Second RTI Appeal</a></li>
+                                                        <li class="fs-20"><a href="javascript:void(0);">Custom Request</a></li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                </div>
+                            </li>
+                            <li class="fs-24"><a href="javascript:void(0);">My RTI</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Pricing</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Blogs</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Team</a></li>
+                            <li class="fs-24"><a href="javascript:void(0);">Contact Us</a></li>
+                            <li class="mobile_menu">
+                                <ul class="nav_menu">
+                                    <li class="fs-28"><a href="javascript:void(0);">Log in / Sign Up</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">File My RTI Now</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">My RTI</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">FAQs</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);">Contact Us</a></li>
+                                    <li class="fs-28"><a href="javascript:void(0);"><span class="call"><img class="img-fluid" src="images/call-support.png" alt=""></span>Support Team</a></li>
+                                </ul>
+                                <ul class="nav_details">
+                                    <li class="fs-18">Email: <a href="mailto:support@FileMyRTI.com">support@FileMyRTI.com</a></li>
+                                    <li class="fs-18">Phone: <a href="tel:+91 1234567890">+91 1234567890</a></li>
+                                    <li class="fs-18">Mon - Sun : 9:00 AM to 7:00 PM</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a href="javascript:void(0);" class="nav_btn">
+                            <div class="toggler"></div>
+                        </a>
+                        <a href="javascript:void(0);" class="nav_btn_m">
+                            <div class="toggler"></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="breadcrumb_banner bg_none">
+            <img class="img-fluid bg_img" src="images/contact/contact-banner.webp" alt="contact us banner">
+                <div class="container">
+                    <div class="row banner_row">
+                        <div class="col-12 col-sm-12">
+                            <div class="breadcrumb">
+                               <ol>
+                                <li class="fs-24"><a href="javascript:void(0);">Home</a></li>
+                                <li class="fs-24 active">My RTI</li>
+                               </ol>
+                            </div>
+                            <div class="breadcrumb_heading">
+                                <h1 class="title fs-72">Contact Us</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </header>
+
+        <section class="dashboard_section overview_table_section">
+            <div class="container">
+
+                <div class="section_heading">
+                    <h2>Welcome Lawyer Name</h2>
+                </div>
+
+
+                <div class="col_box_main">
+                    <div class="col_box_left">
+
+                        <div class="col_box">
+                            <div class="col_box_ico"> <img src="images/dashboard-overview/rti-icon1.png" alt=""> </div>
+                            <h2 class="title_part"> 08 </h2>
+                            <p> Active RTIs </p>
+                        </div>
+
+                        <div class="col_box">
+                            <div class="col_box_ico"> <img src="images/dashboard-overview/rti-icon2.png" alt=""> </div>
+                            <h2 class="title_part"> 03 </h2>
+                            <p> Pending RTIs </p>
+                        </div>
+
+                        <div class="col_box">
+                            <div class="col_box_ico"> <img src="images/dashboard-overview/rti-icon3.png" alt=""> </div>
+                            <h2 class="title_part"> 02 </h2>
+                            <p> Filed RTIs </p>
+                        </div>
+
+                        <div class="col_box">
+                            <div class="col_box_ico"> <img src="images/dashboard-overview/rti-icon4.png" alt=""> </div>
+                            <h2 class="title_part"> 13 </h2>
+                            <p> Total RTIs </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="col_box_right">
+                        <div class="col_logo"> <img src="images/dashboard-overview/s-logo.png" alt=""> </div>
+                        <div class="arrow_col"> 
+                            <a href="#!" class="click_col"> 
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </a> 
+
+                            <div class="col_dropdown">
+                                <ul>
+                                    <li> <a href="#!"> <span> <img src="images/dashboard-overview/user-new.png" alt=""> </span> Profile Edit </a> </li>
+                                    <li> <a href="#!"> <span> <img src="images/dashboard-overview/password.png" alt=""> </span> Change Password</a> </li>
+                                    <li> <a href="#!"> <span> <img src="images/dashboard-overview/log-out.png" alt=""> </span> Log Out </a> </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                            <!-- for disabled modal remove class active -->
+                            <div class="personal_detail_modal active">
+                                <div class="personal_detail_modal_wrap">
+                                    <div class="modal_header">
+                                        <h4 class="heading">Personal Details</h4>
+                                        <button class="close">
+                                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M5.29289 5.29289C5.68342 4.90237 6.31658 4.90237 6.70711 5.29289L12 10.5858L17.2929 5.29289C17.6834 4.90237 18.3166 4.90237 18.7071 5.29289C19.0976 5.68342 19.0976 6.31658 18.7071 6.70711L13.4142 12L18.7071 17.2929C19.0976 17.6834 19.0976 18.3166 18.7071 18.7071C18.3166 19.0976 17.6834 19.0976 17.2929 18.7071L12 13.4142L6.70711 18.7071C6.31658 19.0976 5.68342 19.0976 5.29289 18.7071C4.90237 18.3166 4.90237 17.6834 5.29289 17.2929L10.5858 12L5.29289 6.70711C4.90237 6.31658 4.90237 5.68342 5.29289 5.29289Z" fill="#0F1729"></path>
+                                                </svg>
+                                        </button>
+                                    </div>
+                                    <div class="modal_body">
+                                        <div class="faq_item_wrap">
+                                            <div class="db_item_wrap">
+                                                <div class="form_item">
+                                                    <label for="first_name">First Name</label>
+                                                    <input class="form_field" type="text" name="first_name" id="" placeholder="First Name" required="">
+                                                </div>
+                                                <div class="form_item">
+                                                    <label for="last_name">Last Name</label>
+                                                    <input class="form_field" type="text" name="last_name" id="" placeholder="Last Name" required="">
+                                                </div>
+                                            </div>
+                                            <div class="db_item_wrap">
+                                                <div class="form_item">
+                                                    <label for="last_name">Phone Number</label>
+                                                    <input class="form_field" type="tel" name="" id="" placeholder="Enter Your Number" required="">
+                                                </div>
+                                                <div class="form_item">
+                                                    <label for="first_name">Email</label>
+                                                    <input class="form_field" type="email" name="" id="" placeholder="Enter Your Email" required="">
+                                                </div>
+                                            </div>
+                                            <div class="db_item_wrap">
+                                                <div class="form_item">
+                                                    <label for="first_name">Full Address</label>
+                                                    <textarea class="form_field" name="" id=""></textarea>
+                                                </div>
+                                                <div class="form_item">
+                                                    <label for="last_name">Aadhar Number</label>
+                                                    <input class="form_field" type="number" name="" id="" placeholder="1234 5678 0000" required="">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="modal_action">
+                                        <a href="javascript:void(0);" class="theme-btn"><span>Save Changes</span></a>
+                                    </div>
+                                </div>
+                                <div class="modal_bg"></div>
+                            </div>
+                </div>
+
+
+                <div class="tab_overview">
+              
+                     <div class="tab_overview_up">
+                        <ul>
+                            <li><a href="#!" class="overview_click active" data-id="active_rti"> Active RTIs </a></li>
+                            <li><a href="#!" class="overview_click" data-id="pending_rti"> Pending RTIs </a></li>
+                            <li><a href="#!" class="overview_click" data-id="filed_rti"> Filed RTIs </a></li>
+                            <li><a href="#!" class="overview_click" data-id="total_rti"> Total RTIs </a></li>
+                        </ul>
+                     </div>
+
+
+                     <div class="tab_overview_bottom">
+
+                        <div class="overview_data tab-active" data-id="active_rti"> 
+                             <div class="tab_overview_data">
+                                <table>
+                                     <thead> 
+                                        <th> Date</th>    
+                                        <th> Application No </th>    
+                                        <th> Name</th>    
+                                        <th> Status </th>    
+                                    </thead>
+
+                                    <tbody>
+                                        <tr>
+                                                <td><a href="#!"> <div class="date_month_table"> <span class="date_table"> 10 </span> <span class="month_table"> DEC 24 </span> </div> </a> </td>
+                                                <td><a href="#!"> 1234567 </a></td>
+                                                <td><a href="#!"> <div class="strong_data"> PSL Narayana </div></a> </td>
+                                                <td><a href="#!"><div class="status_btn"> Active <span> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.83928 23.6492C6.32516 24.1169 7.11186 24.1169 7.5965 23.6492L17.8721 13.7329C18.8426 12.7964 18.8426 11.277 17.8721 10.3404L7.52209 0.350952C7.04119 -0.111943 6.26429 -0.117941 5.77717 0.338959C5.27886 0.805452 5.27409 1.57414 5.76369 2.04783L15.2365 11.1882C15.7224 11.6571 15.7224 12.4162 15.2365 12.8851L5.83928 21.9535C5.3534 22.4212 5.3534 23.1815 5.83928 23.6492Z" fill="#0384D4"/>
+                                                    </svg> </span></a> </div>
+                                                </td>
+                                        </tr>
+
+
+                                        <tr>
+                                            <td><a href="#!"> <div class="date_month_table"> <span class="date_table"> 10 </span> <span class="month_table"> DEC 24 </span> </div> </a> </td>
+                                                <td><a href="#!"> 1234567 </a></td>
+                                                <td><a href="#!"> <div class="strong_data"> PSL Narayana </div></a> </td>
+                                                <td><a href="#!"><div class="status_btn"> Active <span> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.83928 23.6492C6.32516 24.1169 7.11186 24.1169 7.5965 23.6492L17.8721 13.7329C18.8426 12.7964 18.8426 11.277 17.8721 10.3404L7.52209 0.350952C7.04119 -0.111943 6.26429 -0.117941 5.77717 0.338959C5.27886 0.805452 5.27409 1.57414 5.76369 2.04783L15.2365 11.1882C15.7224 11.6571 15.7224 12.4162 15.2365 12.8851L5.83928 21.9535C5.3534 22.4212 5.3534 23.1815 5.83928 23.6492Z" fill="#0384D4"/>
+                                                    </svg> </span></a> </div>
+                                            </td>
+                                        </tr>
+
+
+                                        <tr>
+                                            <td><a href="#!"> <div class="date_month_table"> <span class="date_table"> 10 </span> <span class="month_table"> DEC 24 </span> </div> </a> </td>
+                                                <td><a href="#!"> 1234567 </a></td>
+                                                <td><a href="#!"> <div class="strong_data"> PSL Narayana </div></a> </td>
+                                                <td><a href="#!"><div class="status_btn"> Active <span> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.83928 23.6492C6.32516 24.1169 7.11186 24.1169 7.5965 23.6492L17.8721 13.7329C18.8426 12.7964 18.8426 11.277 17.8721 10.3404L7.52209 0.350952C7.04119 -0.111943 6.26429 -0.117941 5.77717 0.338959C5.27886 0.805452 5.27409 1.57414 5.76369 2.04783L15.2365 11.1882C15.7224 11.6571 15.7224 12.4162 15.2365 12.8851L5.83928 21.9535C5.3534 22.4212 5.3534 23.1815 5.83928 23.6492Z" fill="#0384D4"/>
+                                                    </svg> </span></a> </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td><a href="#!"> <div class="date_month_table"> <span class="date_table"> 10 </span> <span class="month_table"> DEC 24 </span> </div> </a> </td>
+                                                <td><a href="#!"> 1234567 </a></td>
+                                                <td><a href="#!"> <div class="strong_data"> PSL Narayana </div></a> </td>
+                                                <td><a href="#!"><div class="status_btn"> Active <span> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.83928 23.6492C6.32516 24.1169 7.11186 24.1169 7.5965 23.6492L17.8721 13.7329C18.8426 12.7964 18.8426 11.277 17.8721 10.3404L7.52209 0.350952C7.04119 -0.111943 6.26429 -0.117941 5.77717 0.338959C5.27886 0.805452 5.27409 1.57414 5.76369 2.04783L15.2365 11.1882C15.7224 11.6571 15.7224 12.4162 15.2365 12.8851L5.83928 21.9535C5.3534 22.4212 5.3534 23.1815 5.83928 23.6492Z" fill="#0384D4"/>
+                                                    </svg> </span></a> </div>
+                                            </td>
+                                        </tr>
+
+                                       
+                                    </tbody>
+
+                                </table>
+
+                                <div class="btn_view_more">
+                                    <a href="#!" class="theme-btn"> <span> View More </span> </a>
+                                </div>
+
+                             </div>
+                        </div>
+
+
+                        <div class="overview_data" data-id="pending_rti"> 
+                            <div class="tab_overview_data">
+                               2
+                            </div>
+                        </div>
+
+
+                         <div class="overview_data" data-id="filed_rti"> 
+                            <div class="tab_overview_data">
+                              3
+                            </div>
+                         </div>
+
+                        <div class="overview_data" data-id="total_rti"> 
+                            <div class="tab_overview_data">
+                              4
+                            </div>
+                        </div>
+
+
+                     </div>
+
+
+                </div>
+
+
+                
+                
+               
+            </div>
+        </section>
+
+
+
+
+        <section class="cta_section">
+            <div class="cta_bg">
+                <img class="cta_bg_img bg_img" src="images/cta_bg.webp" alt="cta bg">
+                <div class="container">
+                    <div class="cta_text">
+                        <div class="section_heading">
+                            <h4 class="fs-56 fw-700">Bringing transparency closer, one RTI at a time.</h4>
+                        </div>
+                        <a href="javascipt:void(0);" class="theme-btn"><span>File My RTI Now</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+
+    <!-- footer section start -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row footer_top">
+                <div class="col-12 col-sm-8">
+                    <div class="footer_logo">
+                        <a href="javaScript:void(0);"><img class="img-fluid" src="images/footer/footer-logo.webp" alt="Logo"></a>
+                        <p class="footer_tagline fs-24">India’s Simplest Way to File My RTI.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-4">
+                    <div class="footer_social">
+                        <ul>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/linkdin.webp" alt="Linkedin"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/facebook.webp" alt="Facebook"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/twitter.webp" alt="Twitter"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/insta.webp" alt="Instagram"></a></li>
+                            <li><a href="jaavascript:void(0);"><img class="img-fluid" src="images/footer/youtube.webp" alt="YouTube"></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row footer_middle">
+                <div class="col-12 col-sm-8">
+                    <div class="row">
+                        <div class="col-12 col-sm-6">
+                            <div class="footer_info">
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/mdi_location.webp" alt="location icon">
+                                    </div>
+                                    <div class="li_text fs-20"># 202, Radhakrishna Residency, Kalyannagar Phase 3, Hyderabad - 500045.</div>
+                                </div>
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/ic_baseline-phone.webp" alt="call icon">
+                                    </div>
+                                    <div class="li_text fs-20"><a href="tel:+91 1234567890">+91 1234567890</a></div>
+                                </div>
+                                <div class="footer_info_li">
+                                    <div class="li_icon">
+                                        <img class="img-fluid" src="images/footer/material-symbols_mail.webp" alt="mail icon">
+                                    </div>
+                                    <div class="li_text fs-20"><a href="mailto:support@FileMyRTI.com">support@FileMyRTI.com</a></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="footer_nav">
+                                <div class="footer_heading fs-20 fw-700">Quick Links</div>
+                                <div class="footer_links">
+                                    <ul>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">File My RTI Now</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Services</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Who We Are</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Careers</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">My RTI</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Pricing</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Contact Us</a></li>
+                                        <li class="fs-20"><a href="jaavascript:void(0);">Open Forum</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-4">
+                    <div class="footer_subscribe">
+                        <div class="footer_heading fs-20 fw-700">Remain Updated</div>
+                        <form action="#">
+                            <input class="form-field" type="email" placeholder="Your Email Address">
+                            <button class="theme-btn fs-24"><span>Sign up</span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row footer_bottom">
+                <div class="col-12 col-sm-6">
+                    <p class="fs-20">Copyright @ 2024 A product of New AI Technologies</p>
+                </div>
+                <div class="col-12 col-sm-6">
+                    <div class="footer_terms">
+                        <a class="fs-20" href="jaavascript:void(0);">Terms & Conditions</a>
+                        <a class="fs-20" href="jaavascript:void(0);">Refund Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer section end -->
+
+
+   
+
+
+     <script src="js/jquery.min.js"></script>
+     <script src="js/slick.min.js"></script> 
+     <script src="js/custom-script.js"></script> 
+</body>
+</html>

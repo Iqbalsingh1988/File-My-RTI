@@ -1,0 +1,67 @@
+
+.pricing_page_section {
+    position: relative;
+    overflow: hidden;
+}
+
+.select_state .form_item {
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    column-gap: 1.875vw;
+    width: 100%;
+}
+.select_state .form_item label {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--theme-blue-color);
+}
+.select_state .form_field {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.625vw 1.25vw;
+    font-size: 1.04167vw;
+    border: 1px solid var(--theme-btn-color);
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M8.75 12.25L15 18.5L21.25 12.25" stroke="%230384D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: contain;
+    background-position-x: 96%;
+    background-position-y: center;
+}
+
+.what_we_do_wrap {
+    background-color: var(--theme-blue-color);
+    padding: 1.14583vw 1.875vw 1.875vw;
+}
+.what_we_do_heading * {
+    font-size: 1.875vw;
+    font-weight: 700;
+    margin-bottom: 0.667em;
+    color: var(--theme-white-color);
+}
+.what_we_do_wrap .info_row {
+    font-size: 20px;
+    color: var(--theme-white-color);
+}
+.what_we_do_wrap .info_row span,
+.what_we_do_wrap .info_row strong,
+.what_we_do_wrap .info_row b {
+    font-weight: 700;
+}
+.what_we_do_wrap .info_row {
+    padding-bottom: 24px;
+}
+.what_we_do_wrap .info_row + .info_row {
+    padding-top: 24px;
+    padding-bottom: 24px;
+    border-top: 1px solid var(--theme-white-color);
+}
+.what_we_do_wrap .info_row:last-child {
+    padding-bottom: 0;
+}
