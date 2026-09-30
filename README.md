@@ -1,4 +1,4 @@
-# Updapt Project
+# File-My_RTI Project
 
 Responsive business website developed using HTML5, CSS3,
 JavaScript and Bootstrap.
